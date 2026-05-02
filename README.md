@@ -62,7 +62,7 @@ python --version
 
 CLONE O REPOSITORIO
 
-git clone https://github.com/marcelomarcomini10/securepass-cli.git
+git clone https://github.com/marcelomarcomini10/securepass-cli
 cd securepass-cli
 
 ---------------------------------------------------------------------------------------------------
